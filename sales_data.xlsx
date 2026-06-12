@@ -1,0 +1,13 @@
+├── Dataset
+│   └── sales_data.xlsx (or CSV file)
+│
+├── Dashboard
+│   └── Sales_Dashboard.pbix (Power BI file)
+│
+├── Screenshots
+│   ├── dashboard_overview.png
+│   ├── sales_trend.png
+│   └── top_products.png
+│
+├── README.md
+└── Project_Report.pdf
